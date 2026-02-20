@@ -18,7 +18,7 @@ const HomeBanner = () => {
                 />
 
                 <div className="absolute inset-0 z-11">
-                    <Image src="/assets/pattern.png" alt="pattern" fill className="object-cover" priority />
+                    <Image src="/assets/pattern.png" alt="Apex Meridian characteristic texture background" title="Strategic Excellence Background" fill className="object-cover" priority />
                 </div>
 
                 {/* Content */}

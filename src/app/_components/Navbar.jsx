@@ -34,7 +34,7 @@ const Navbar = () => {
                     {/* Logo */}
                     <div className="flex-shrink-0">
                         <Link href="/">
-                            <Image src="/assets/logo.svg" alt="Apex Meridian" width={220} height={40} className="w-auto h-10 lg:h-12" />
+                            <Image src="/assets/logo.svg" alt="Apex Meridian - Tier-1 Strategic Advisory Logo" width={220} height={40} className="w-auto h-10 lg:h-12" priority />
                         </Link>
                     </div>
 
@@ -75,7 +75,7 @@ const Navbar = () => {
                 <div className={`fixed inset-0 bg-[#0C271A] z-50 transition-transform duration-300 md:hidden ${isMenuOpen ? 'translate-x-0' : 'translate-x-full'}`}>
                     <div className="p-6 flex flex-col h-full">
                         <div className="flex justify-between items-center mb-12">
-                            <Image src="/assets/logo.svg" alt="Apex Meridian" width={150} height={35} />
+                            <Image src="/assets/logo.svg" alt="Apex Meridian Logo" width={150} height={35} />
                             <button onClick={() => setIsMenuOpen(false)} className="text-white">
                                 <X size={28} />
                             </button>

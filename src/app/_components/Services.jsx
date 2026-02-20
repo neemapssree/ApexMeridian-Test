@@ -51,7 +51,7 @@ const Services = () => {
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7 md:gap-12">
                     {services.map((service, index) => (
                         <div key={index} className="bg-white rounded-[2.5rem] p-8 md:p-10 flex flex-col items-start transition-all hover:shadow-xl group">
-                            <Image src={service.icon} alt="services" title="services" width={56} height={56} className="mb-5" />
+                            <Image src={service.icon} alt={`${service.title} icon`} title={service.title} width={56} height={56} className="mb-5" />
                             <h3 className="text-xl md:text-3xl font-inria-serif text-[#0C271A] mb-4">{service.title}</h3>
                             <p className="text-[#5C6970] font-inter mb-4 text-[16px] leading-relaxed">
                                 {service.description}
@@ -69,7 +69,7 @@ const Services = () => {
                     ))}
                 </div>
             </div>
-        </section>
+        </section >
     );
 };
 

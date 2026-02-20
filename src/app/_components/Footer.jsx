@@ -9,7 +9,7 @@ const Footer = () => {
                     {/* Logo */}
                     <div className="flex-shrink-0">
                         <Link href="/">
-                            <Image src="/assets/logo.svg" alt="Apex Meridian" width={220} height={40} className="w-auto h-10 lg:h-12" />
+                            <Image src="/assets/logo.svg" alt="Apex Meridian - Strategic Excellence" width={220} height={40} className="w-auto h-10 lg:h-12" />
                         </Link>
                     </div>
 

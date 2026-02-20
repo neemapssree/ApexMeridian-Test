@@ -47,7 +47,7 @@ const ModalForm = ({ onClose }) => {
   return (
     <form onSubmit={handleSubmit} className="space-y-4 min-w-[300px] md:min-w-[400px]">
       <h2 className="text-2xl font-bold text-[#0C271A] font-inria-serif mb-2">Schedule Consultation</h2>
-      <p className="text-gray-600 mb-4">Leave your details and we'll get back to you shortly.</p>
+      <p className="text-gray-600 mb-4">Leave your details and we&apos;ll get back to you shortly.</p>
 
       {status.message && (
         <div className={`p-3 rounded-md text-sm ${status.type === 'success' ? 'bg-green-100 text-green-700' : 'bg-red-100 text-red-700'}`}>

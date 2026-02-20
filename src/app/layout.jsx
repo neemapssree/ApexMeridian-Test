@@ -17,8 +17,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Apex Meridian",
-  description: "Apex Meridian Web App",
+  title: "Apex Meridian | Tier-1 Strategic Advisory for Private Equity & Growth CEOs",
+  description: "Premier strategic advisory firm providing M&A transaction advisory, corporate transformation, and growth strategy for private equity firms, corporate innovation teams, and growth-focused CEOs.",
+  keywords: ["strategic advisory", "private equity advisory", "M&A advisory", "corporate transformation", "growth strategy", "Apex Meridian", "business consulting Dubai"],
 };
 
 export default function RootLayout({ children }) {

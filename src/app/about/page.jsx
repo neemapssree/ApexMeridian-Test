@@ -1,7 +1,10 @@
-'use client';
-
 import Image from "next/image";
 import { Award, Users, Target, ShieldCheck } from "lucide-react";
+
+export const metadata = {
+    title: "About Us | Apex Meridian Strategic Advisory",
+    description: "Learn about Apex Meridian's commitment to strategic excellence, our story of pioneering solutions, and the core values that drive our results-oriented approach.",
+};
 
 const values = [
     {
@@ -32,7 +35,7 @@ export default function AboutPage() {
             {/* Hero Section */}
             <section className="relative pt-40 pb-20 md:pt-60 md:pb-32 bg-[#0C271A] overflow-hidden">
                 <div className="absolute inset-0 z-0">
-                    <Image src="/assets/pattern.png" alt="pattern" fill className="object-cover opacity-30" />
+                    <Image src="/assets/pattern.png" alt="Apex Meridian characteristic pattern background" fill className="object-cover opacity-30" />
                 </div>
                 <div className="container relative z-10 mx-auto px-4 text-center">
                     <span className="inline-block text-[#C9AA5F] text-[14px] font-medium tracking-[0.2em] uppercase mb-6">About Apex Meridian</span>
@@ -60,7 +63,7 @@ export default function AboutPage() {
                                     Founded on the belief that complexity is an opportunity for competitive advantage, Apex Meridian has grown into a premier strategic advisory firm for private equity and growth-focused CEOs.
                                 </p>
                                 <p>
-                                    Our journey began with a small team of former partners from top-tier firms who saw a gap in the market: the need for advisory that doesn't just deliver a report, but stays through the execution.
+                                    Our journey began with a small team of former partners from top-tier firms who saw a gap in the market: the need for advisory that doesn&apos;t just deliver a report, but stays through the execution.
                                 </p>
                                 <p>
                                     Today, we are proud to have guided over $2B in capital initiatives, building lasting capabilities for our clients across multiple continents.
@@ -71,7 +74,7 @@ export default function AboutPage() {
                             <div className="absolute inset-0 bg-[#0C271A]/10 z-10" />
                             <Image
                                 src="/assets/pattern.png"
-                                alt="Apex Meridian Office"
+                                alt="Apex Meridian strategic solutions illustration"
                                 fill
                                 className="object-cover"
                             />
